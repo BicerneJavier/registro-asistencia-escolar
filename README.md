@@ -1,4 +1,4 @@
-# Sistema de Resgistro de Asistencias
+# Sistema de Registro de Asistencias
 
 API REST desarrollada con Spring Boot para la gestión de alumnos, profesores, cursos y asistencias. El proyecto fue diseñado aplicando una arquitectura en capas basada en el patrón MVC, utilizando buenas prácticas de desarrollo backend, persistencia con JPA y documentación automática mediante Swagger.
 
