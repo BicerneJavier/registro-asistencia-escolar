@@ -1,0 +1,6 @@
+info:
+  name: DELETE - Eliminar Alumno
+  type: folder
+  seq: 1
+
+request: {}

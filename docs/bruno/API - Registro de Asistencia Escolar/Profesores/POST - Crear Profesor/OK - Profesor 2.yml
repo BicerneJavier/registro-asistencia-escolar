@@ -1,0 +1,26 @@
+info:
+  name: OK - Profesor 2
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/profesores
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Laura",
+        "apellido": "Martinez",
+        "email": "laura.martinez@escuela.edu.ar",
+        "dni": "27888999",
+        "password": "abcdef",
+        "especialidad": "Física"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

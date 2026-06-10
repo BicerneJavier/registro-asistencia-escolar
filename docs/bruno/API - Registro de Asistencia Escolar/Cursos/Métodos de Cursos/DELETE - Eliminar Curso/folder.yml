@@ -1,0 +1,6 @@
+info:
+  name: DELETE - Eliminar Curso
+  type: folder
+  seq: 1
+
+request: {}

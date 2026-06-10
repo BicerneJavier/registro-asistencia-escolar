@@ -1,0 +1,25 @@
+info:
+  name: Error - DNI faltante
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/profesores
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Carlos",
+        "apellido": "Rodriguez",
+        "email": "carlos@escuela.edu.ar",
+        "password": "123456",
+        "especialidad": "Ciencias sociales"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,6 @@
+info:
+  name: GET - Listar Alumnos
+  type: folder
+  seq: 1
+
+request: {}

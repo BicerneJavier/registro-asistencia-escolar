@@ -1,0 +1,6 @@
+info:
+  name: GET - Obtener Profesor
+  type: folder
+  seq: 1
+
+request: {}

@@ -1,0 +1,6 @@
+info:
+  name: GET - Listar Cursos
+  type: folder
+  seq: 1
+
+request: {}

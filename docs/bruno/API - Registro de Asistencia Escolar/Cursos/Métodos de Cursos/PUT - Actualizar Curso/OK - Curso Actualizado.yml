@@ -1,0 +1,25 @@
+info:
+  name: OK - Curso Actualizado
+  type: http
+  seq: 1
+
+http:
+  method: PUT
+  url: http://localhost:8080/api/cursos/2
+  body:
+    type: json
+    data: |-
+      {
+        "materia": "Contabilidad Avanzada",
+        "horaInicio": "14:00",
+        "horaFin": "18:00",
+        "aula": "109",
+        "profesorId": 4
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

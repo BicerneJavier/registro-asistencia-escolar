@@ -1,0 +1,26 @@
+info:
+  name: Error - Email Duplicado
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/profesores
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Miguel",
+        "apellido": "Fernandez",
+        "email": "miguel.fernandez@escuela.edu.ar",
+        "dni": "41234155",
+        "password": "76894",
+        "especialidad": "Biología"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

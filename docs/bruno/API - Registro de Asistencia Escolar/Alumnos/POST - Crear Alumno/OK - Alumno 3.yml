@@ -1,0 +1,26 @@
+info:
+  name: OK - Alumno 3
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/alumnos
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "María",
+        "apellido": "Gómez",
+        "email": "maria.gomez@correo.com",
+        "dni": "38987654",
+        "password": "abcdef",
+        "legajo": 1624
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

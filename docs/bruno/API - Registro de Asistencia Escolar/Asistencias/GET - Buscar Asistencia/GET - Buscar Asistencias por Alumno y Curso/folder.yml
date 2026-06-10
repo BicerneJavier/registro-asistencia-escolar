@@ -1,0 +1,6 @@
+info:
+  name: GET - Buscar Asistencias por Alumno y Curso
+  type: folder
+  seq: 1
+
+request: {}

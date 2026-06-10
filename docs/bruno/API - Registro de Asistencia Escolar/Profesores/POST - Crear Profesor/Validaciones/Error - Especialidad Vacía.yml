@@ -1,0 +1,26 @@
+info:
+  name: Error - Especialidad Vacía
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/profesores
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "María",
+        "apellido": "Toro",
+        "email": "mariaToro@escuela.edu.ar",
+        "dni": "21868789",
+        "password": "abcdef",
+        "especialidad": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

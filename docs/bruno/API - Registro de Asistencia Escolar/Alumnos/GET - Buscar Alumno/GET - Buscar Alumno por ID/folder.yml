@@ -1,0 +1,6 @@
+info:
+  name: GET - Buscar Alumno por ID
+  type: folder
+  seq: 1
+
+request: {}

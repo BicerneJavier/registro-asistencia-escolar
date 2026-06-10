@@ -1,0 +1,6 @@
+info:
+  name: GET - Buscar Alumno por Legajo
+  type: folder
+  seq: 1
+
+request: {}

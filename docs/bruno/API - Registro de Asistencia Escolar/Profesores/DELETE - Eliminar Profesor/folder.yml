@@ -1,0 +1,6 @@
+info:
+  name: DELETE - Eliminar Profesor
+  type: folder
+  seq: 1
+
+request: {}

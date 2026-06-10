@@ -1,0 +1,24 @@
+info:
+  name: OK - Asistencia 5
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/asistencias
+  body:
+    type: json
+    data: |-
+      {
+        "fecha": "2026-06-11",
+        "alumnoId": 1,
+        "cursoId": 1,
+        "estadoAsistencia": "AUSENTE"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,26 @@
+info:
+  name: Error - Nombre Vacío
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/profesores
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "",
+        "apellido": "Rodriguez",
+        "email": "carlos@escuela.edu.ar",
+        "dni": "22123456",
+        "password": "123456",
+        "especialidad": "Ciencias de la computación"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

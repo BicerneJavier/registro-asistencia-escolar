@@ -1,0 +1,25 @@
+info:
+  name: OK - Curso 1
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/cursos
+  body:
+    type: json
+    data: |-
+      {
+        "materia": "Laboratorio de Software",
+        "horaInicio": "18:00",
+        "horaFin": "22:00",
+        "aula": "206",
+        "profesorId": 6
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

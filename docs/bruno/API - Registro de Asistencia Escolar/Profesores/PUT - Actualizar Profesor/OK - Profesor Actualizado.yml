@@ -1,0 +1,26 @@
+info:
+  name: OK - Profesor Actualizado
+  type: http
+  seq: 1
+
+http:
+  method: PUT
+  url: http://localhost:8080/api/profesores/4
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Leandro",
+        "apellido": "Alvarez",
+        "email": "leandroAlvarez@escuela.edu.ar",
+        "dni": "34888999",
+        "password": "abc123",
+        "especialidad": "Programación"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,14 @@
+info:
+  name: OK - Alumnos del Curso
+  type: http
+
+http:
+  method: GET
+  url: http://localhost:8080/api/cursos/1/alumnos
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

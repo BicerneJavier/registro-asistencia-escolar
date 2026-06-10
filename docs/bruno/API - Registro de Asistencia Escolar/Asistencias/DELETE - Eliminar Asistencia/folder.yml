@@ -1,0 +1,6 @@
+info:
+  name: DELETE - Eliminar Asistencia
+  type: folder
+  seq: 1
+
+request: {}

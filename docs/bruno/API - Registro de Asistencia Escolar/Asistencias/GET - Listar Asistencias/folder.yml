@@ -1,0 +1,6 @@
+info:
+  name: GET - Listar Asistencias
+  type: folder
+  seq: 1
+
+request: {}

@@ -1,0 +1,6 @@
+info:
+  name: GET - Listar Profesores
+  type: folder
+  seq: 1
+
+request: {}

@@ -1,0 +1,18 @@
+info:
+  name: OK - Curso Encontrado
+  type: http
+
+http:
+  method: GET
+  url: http://localhost:8080/api/cursos/aula?aula=206
+  params:
+    - name: aula
+      value: "206"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

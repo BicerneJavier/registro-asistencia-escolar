@@ -1,0 +1,26 @@
+info:
+  name: Error - Nombre Vacío
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/alumnos
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "",
+        "apellido": "Pérez",
+        "email": "juan@correo.com",
+        "dni": "43815658",
+        "password": "123456",
+        "legajo": 9093
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,26 @@
+info:
+  name: OK - Profesor 3
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/profesores
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Miguel",
+        "apellido": "Fernandez",
+        "email": "miguel.fernandez@escuela.edu.ar",
+        "dni": "30111222",
+        "password": "password123",
+        "especialidad": "Programación"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

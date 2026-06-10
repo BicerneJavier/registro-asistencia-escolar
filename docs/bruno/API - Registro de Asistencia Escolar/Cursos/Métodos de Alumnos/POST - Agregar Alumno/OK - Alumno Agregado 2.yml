@@ -1,0 +1,15 @@
+info:
+  name: 'OK - Alumno Agregado 2 '
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/cursos/1/alumnos/2
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

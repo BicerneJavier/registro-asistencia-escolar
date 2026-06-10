@@ -1,0 +1,26 @@
+info:
+  name: Error - Email Duplicado
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/alumnos
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Pedro",
+        "apellido": "López",
+        "email": "juan.perez@correo.com",
+        "dni": "44777888",
+        "password": "123456",
+        "legajo": 2965
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

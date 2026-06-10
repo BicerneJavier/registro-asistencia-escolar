@@ -1,0 +1,26 @@
+info:
+  name: OK - Alumno 2
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/alumnos
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Lucas",
+        "apellido": "Fernández",
+        "email": "lucas.fernandez@correo.com",
+        "dni": "42111222",
+        "password": "password123",
+        "legajo": 1514
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

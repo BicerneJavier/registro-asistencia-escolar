@@ -1,0 +1,26 @@
+info:
+  name: Error - Legajo Inválido
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/alumnos
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Gustavo",
+        "apellido": "Polo",
+        "email": "Guspo@correo.com",
+        "dni": "12333444",
+        "password": "abcdef",
+        "legajo": "1624"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
